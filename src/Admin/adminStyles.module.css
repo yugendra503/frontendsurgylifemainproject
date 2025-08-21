@@ -1,0 +1,71 @@
+
+.breadgum{
+background-color: #1E88E5
+}
+.breadgum{
+    color: #fff;
+    padding:25px 0px;
+    text-align: center;
+    font-size: 1.9rem;
+}
+
+.bx_shadow{
+    box-shadow: 1px 1px 7px 1px #cdcdcd;
+    padding: 30px;
+}
+
+.adminLink a{
+    text-decoration: none;
+    font-weight: 600;
+}
+.adminMain p{
+margin-bottom: 8px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+}
+ul li a:hover{
+    color: #43A047;
+}
+ul{
+    list-style: none;
+}
+
+ul li{
+    margin-bottom: 20px;
+}
+
+.status {
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.pending {
+    background-color: #ffcc00;
+}
+
+.confirmed {
+    background-color: #28a745;
+}
+
+.cancelled {
+    background-color: #f21a2f; 
+}
+
+.completed {
+    background-color:#007BFF; 
+}
+
+.loading {
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.error {
+    color: red;
+    text-align: center;
+}
+

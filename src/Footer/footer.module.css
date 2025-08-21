@@ -1,0 +1,31 @@
+
+.footer{
+    background-color:#0D47A1;  
+    padding: 25px 0px;
+}
+.footerbottom{
+    background-color:#1855b1;  
+    padding: 25px 0px;
+    color: white;
+}
+.footer p {
+    color: white;
+    margin: 0%;
+}
+.footer h4{
+     color: white;
+    margin: 0%;
+}
+.StarIcon{
+    color:white;
+}
+.StarIcon:hover{
+    color: gold;
+}
+
+.treatment:hover{
+    color: rgb(254, 187, 19) !important;
+    transform: scale(1.05);
+}
+
+
