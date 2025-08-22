@@ -4,8 +4,8 @@ import useCustomData from './useCustomData'
 import { NavLink } from 'react-router-dom'
 const SubDoctorQualification = () => {
 
-    const data=useCustomData(`http://localhost:4000/location`)
-    const data1=useCustomData (`http://localhost:4000/doctor`)
+    const data=useCustomData(`https://backendsurgylife-1.onrender.com/location`)
+    const data1=useCustomData (`https://backendsurgylife-1.onrender.com/doctor`)
 
   return (
     <main>
