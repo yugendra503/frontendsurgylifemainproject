@@ -16,7 +16,7 @@ const EditDoctor = () => {
     const navigate=useNavigate()
   
    useEffect(()=>{
-    axios.get(`http://localhost:4000/doctor/${sid}`)
+    axios.get(`https://backendsurgylife-1.onrender.com/doctor/${sid}`)
      .then((res)=>{
      setTrtname(res.data.trtname);
      setDname(res.data.dname);
@@ -36,7 +36,7 @@ const EditDoctor = () => {
 
 const addDoctorData=(e)=>{
     e.preventDefault()
-    axios.put(`http://localhost:4000/doctor/${sid}`,{
+    axios.put(`https://backendsurgylife-1.onrender.com/doctor/${sid}`,{
       trtname,
       dname,
       dexperience,
