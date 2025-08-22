@@ -11,7 +11,7 @@ const AdminDashboard = () => {
   const navigate=useNavigate();
 
   useEffect(()=>{
-  axios.get(`http://localhost:4000/admindashboard`,{
+  axios.get(`https://backendsurgylife-1.onrender.com/admindashboard`,{
     headers:{
       "y-token":token,
     },
