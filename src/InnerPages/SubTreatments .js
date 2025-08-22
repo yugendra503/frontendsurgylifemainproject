@@ -17,10 +17,6 @@ const SubTreatments = () => {
   //   .catch(err=>{
   //     alert("unable to fetch the Treatment data")
   //   })
-
-     
-
-     
     
   // })
   return (
