@@ -6,7 +6,7 @@ import InnerStyles from './InnerStyles.module.css'
 const DeletePatient = () => {
   const [patientData, setPatientData] = useState([])
   useEffect(()=>{
-    axios.get(`http://localhost:4000/patient`)
+    axios.get(`https://backendsurgylife-1.onrender.com/patient`)
     .then((res)=>{
       setPatientData(res.data)
     })
