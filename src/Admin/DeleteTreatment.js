@@ -13,7 +13,7 @@ import {NavLink} from 'react-router-dom'
 const DeleteTreatment = () => {
     const[data,setData]=useState([])
    useEffect(()=>{
-    axios.get(`http://localhost:4000/uploads`)
+    axios.get(`https://backendsurgylife-1.onrender.com/uploads`)
     .then((res)=>{
       setData(res.data)
     })
@@ -27,7 +27,7 @@ const DeleteTreatment = () => {
   })
   
   const deleteTreatmentData =(tid)=>{
-    axios.delete(`http://localhost:4000/uploads/${tid}`)
+    axios.delete(`https://backendsurgylife-1.onrender.com/uploads/${tid}`)
     .then((res)=>{
       alert("Treatment Deleted Successfully")
     })
