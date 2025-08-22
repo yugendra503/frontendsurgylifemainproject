@@ -4,8 +4,8 @@ import useCustomData from './useCustomData'
 import { NavLink } from 'react-router-dom'
 const SubLocation = () => {
 
-    const data=useCustomData(`http://localhost:4000/uploads`)
-    const data1=useCustomData (`http://localhost:4000/location`)
+    const data=useCustomData(`https://backendsurgylife-1.onrender.com/uploads`)
+    const data1=useCustomData (`https://backendsurgylife-1.onrender.com/location`)
 
   return (
     <main>
