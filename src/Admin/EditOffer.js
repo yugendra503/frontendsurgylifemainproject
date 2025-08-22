@@ -12,7 +12,7 @@ const EditOffer = () => {
     const navigate=useNavigate();
 
      useEffect(()=>{
-    axios.get(`http://localhost:4000/offer/${sid}`)
+    axios.get(`https://backendsurgylife-1.onrender.com/offer/${sid}`)
     .then((res)=>{
         setOname(res.data.oname)
         setOdesc(res.data.odesc)
@@ -25,7 +25,7 @@ const EditOffer = () => {
 
   const updateOfferData=(e)=>{
     e.preventDefault()
-    axios.put(`http://localhost:4000/offer/${sid}`,{
+    axios.put(`https://backendsurgylife-1.onrender.com/offer/${sid}`,{
       oname,
       odesc,
       datetime,
