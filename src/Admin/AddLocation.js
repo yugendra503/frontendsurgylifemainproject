@@ -10,7 +10,7 @@ const AddLocation = () => {
   
     const addSubServiceData=(e)=>{
         e.preventDefault();
-          axios.post(`http://localhost:4000/location`,{
+          axios.post(`https://backendsurgylife-1.onrender.com/location`,{
               trname,
               location,
               })
