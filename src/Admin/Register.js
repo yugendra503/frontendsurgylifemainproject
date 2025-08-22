@@ -13,7 +13,7 @@ const Register = () => {
 
        const adminRegister=(e)=>{
         e.preventDefault();
-        axios.post(`http://localhost:4000/register`,{
+        axios.post(`https://backendsurgylife-1.onrender.com/register`,{
             name,
             email,
             password,
