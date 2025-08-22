@@ -14,7 +14,7 @@ const Footer = () => {
   const[phone,setPhone]=useState("")
   const footersubmitHandler=(e)=>{
     e.preventDefault()
-    axios.post(`http://localhost:4000/footer`,{email,phone})
+    axios.post(`https://backendsurgylife-1.onrender.com/footer`,{email,phone})
     .then((res)=>{
 
       alert("Added sucessfully")
