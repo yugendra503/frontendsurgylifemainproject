@@ -11,7 +11,7 @@ const ForgotPassword = () => {
 
   const forgotsubmitHandler = (e) => {
    e.preventDefault();
-   axios.post("http://localhost:4000/forgotpassword", { email })
+   axios.post("https://backendsurgylife-1.onrender.com/forgotpassword", { email })
     .then(res => {
         alert(res.data);
     })
