@@ -14,7 +14,7 @@ const ResetEmailPassword = () => {
      const resetHandler = (e)=>{
             e.preventDefault()
            axios
-           .post(`http://localhost:4000/resetemailpassword/${uuname}`,{password})
+           .post(`https://backendsurgylife-1.onrender.com/resetemailpassword/${uuname}`,{password})
            .then((res)=>{
             alert("Password Updated Successfully")
             navigate("/admin")
