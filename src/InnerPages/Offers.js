@@ -4,7 +4,7 @@ import axios from 'axios'
 const Offers = () => {
    const[data,setData]=useState([])
   useEffect(()=>{
-    axios.get(`http://localhost:4000/offer`)
+    axios.get(`https://backendsurgylife-1.onrender.com/offer`)
     .then((res)=>{
       setData(res.data)
     })

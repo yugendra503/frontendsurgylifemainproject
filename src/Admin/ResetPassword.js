@@ -11,7 +11,7 @@ setEmail("");
 const resetsubmitHandler = (e)=>{
 e.preventDefault()
 axios
-.post(`http://localhost:4000/resetpassword`,{email})
+.post(`https://backendsurgylife-1.onrender.com/resetpassword`,{email})
 .then((res)=>{
 alert(res.data)
 })

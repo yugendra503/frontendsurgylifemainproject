@@ -7,7 +7,7 @@ const Treatments = () => {
   const [data, setData] = useState([])
 
   useEffect(()=>{
-    axios.get(`http://localhost:4000/uploads`)
+    axios.get(`https://backendsurgylife-1.onrender.com/uploads`)
     .then((res)=>{
        setData(res.data)
     })

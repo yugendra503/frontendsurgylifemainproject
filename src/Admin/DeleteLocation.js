@@ -12,7 +12,7 @@ import {NavLink} from "react-router-dom"
 const DeleteLocation = () => {
   const[data,setData]=useState([])
    useEffect(()=>{
-    axios.get(`http://localhost:4000/location`)
+    axios.get(`https://backendsurgylife-1.onrender.com/location`)
     .then((res)=>{
       setData(res.data)
     })
@@ -26,7 +26,7 @@ const DeleteLocation = () => {
   })
 
   const deleteLocationData =(sid)=>{
-    axios.delete(`http://localhost:4000/location/${sid}`)
+    axios.delete(`https://backendsurgylife-1.onrender.com/location/${sid}`)
     .then((res)=>{
       alert("Location Deleted Successfully")
     })

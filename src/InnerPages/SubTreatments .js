@@ -4,8 +4,8 @@ import useCustomData from './useCustomData'
 import { NavLink } from 'react-router-dom'
 const SubTreatments = () => {
 
-    const data=useCustomData(`http://localhost:4000/uploads`)
-    const data1=useCustomData (`http://localhost:4000/location`)
+    const data=useCustomData(`https://backendsurgylife-1.onrender.com/uploads`)
+    const data1=useCustomData (`https://backendsurgylife-1.onrender.com/location`)
 
   // const [data, setData] = useState([])
 
@@ -17,10 +17,6 @@ const SubTreatments = () => {
   //   .catch(err=>{
   //     alert("unable to fetch the Treatment data")
   //   })
-
-     
-
-     
     
   // })
   return (

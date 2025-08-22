@@ -13,7 +13,7 @@ import {NavLink} from 'react-router-dom'
 const DeleteOffer = () => {
     const[data,setData]=useState([])
    useEffect(()=>{
-    axios.get(`http://localhost:4000/offer`)
+    axios.get(`https://backendsurgylife-1.onrender.com/offer`)
     .then((res)=>{
       setData(res.data)
     })
@@ -27,7 +27,7 @@ const DeleteOffer = () => {
   })
   
   const deleteOfferData =(sid)=>{
-    axios.delete(`http://localhost:4000/offer/${sid}`)
+    axios.delete(`https://backendsurgylife-1.onrender.com/offer/${sid}`)
     .then((res)=>{
       alert("offer Deleted Successfully")
     })

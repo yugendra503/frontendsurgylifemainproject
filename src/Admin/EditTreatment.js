@@ -11,7 +11,7 @@ const EditTreatment = () => {
     const navigate=useNavigate();
 
      useEffect(()=>{
-    axios.get(`http://localhost:4000/uploads/${tid}`)
+    axios.get(`https://backendsurgylife-1.onrender.com/uploads/${tid}`)
     .then((res)=>{
         setTimage(res.data.image)
         setTname(res.data.tname)
@@ -24,7 +24,7 @@ const EditTreatment = () => {
 
   const updateTreatmentData=(e)=>{
     e.preventDefault()
-    axios.put(`http://localhost:4000/uploads/${tid}`,{
+    axios.put(`https://backendsurgylife-1.onrender.com/uploads/${tid}`,{
       timage,
       tname,
       tdesc,

@@ -10,7 +10,7 @@ const AddPatient = () => {
   
   const AddPatientdata=(e)=>{
     e.preventDefault()
-    axios.post(`http://localhost:4000/patient`,{name,email,phone,address})
+    axios.post(`https://backendsurgylife-1.onrender.com/patient`,{name,email,phone,address})
     .then(res=>{
       alert("Patient Added Successfully");
       setName("");

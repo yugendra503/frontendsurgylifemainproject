@@ -14,7 +14,7 @@ const AddTreatment = () => {
     formdata.append("tname",tname);
     formdata.append("tdesc",tdesc);
 
-        axios.post(`http://localhost:4000/uploads/`,formdata)
+        axios.post(`https://backendsurgylife-1.onrender.com/uploads/`,formdata)
           .then((res)=>{
               alert(" Treatment Added Successfully");
               setImage("");

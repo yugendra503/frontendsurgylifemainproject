@@ -10,7 +10,7 @@ const EditLocation = () => {
     const navigate=useNavigate();
 
      useEffect(()=>{
-    axios.get(`http://localhost:4000/location/${sid}`)
+    axios.get(`https://backendsurgylife-1.onrender.com/location/${sid}`)
     .then((res)=>{
         setTrname(res.data.trname)
         setLocation(res.data.location)
@@ -22,7 +22,7 @@ const EditLocation = () => {
 
   const updateLocationData=(e)=>{
     e.preventDefault()
-    axios.put(`http://localhost:4000/location/${sid}`,{
+    axios.put(`https://backendsurgylife-1.onrender.com/location/${sid}`,{
       trname,
       location,
     })

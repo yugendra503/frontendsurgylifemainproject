@@ -14,7 +14,7 @@ const BookAppointmentData = () => {
      const[loading,setLoading] = useState(true);
      const[error, setError] = useState(null);
    useEffect(()=>{
-    axios.get(`http://localhost:4000/bookappointment`)
+    axios.get(`https://backendsurgylife-1.onrender.com/bookappointment`)
     .then((res)=>{
       setData(res.data)
     })
@@ -33,7 +33,7 @@ const BookAppointmentData = () => {
     const fetchAppointments = async () => {
         setLoading(true);
     try {
-      const response = await axios.get('http://localhost:4000/bookappointment');
+      const response = await axios.get('https://backendsurgylife-1.onrender.com/bookappointment');
       setAppointments(response.data.data);
       setLoading(false);
     } catch (err) {
@@ -44,22 +44,14 @@ const BookAppointmentData = () => {
 
   const updateStatus = async (id, newStatus) => {
     try {
-      await axios.put(`http://localhost:4000/bookappointment/${id}`, { status: newStatus });
+      await axios.put(`https://backendsurgylife-1.onrender.com/bookappointment/${id}`, { status: newStatus });
       fetchAppointments(); // Refresh the list
     } catch (err) {
       alert('Failed to update status');
     }
   };
 
-// const deleteappintmentData =(sid)=>{
-//     axios.delete(`http://localhost:4000/bookappointment/${sid}`)
-//     .then((res)=>{
-//       alert("offer Deleted Successfully")
-//     })
-//     .catch((err)=>{
-//       alert("Error Deleting offer")
-//     })
-//   }
+
   return (
   <main>    
         <section>

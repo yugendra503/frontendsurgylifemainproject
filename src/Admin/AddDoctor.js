@@ -12,7 +12,7 @@ const AddDoctor = () => {
   
    const addServiceData=(e)=>{
     e.preventDefault();
-    axios.post(`http://localhost:4000/doctor`,{
+    axios.post(`https://backendsurgylife-1.onrender.com/doctor`,{
       trtname,dname,dexperience,dqualification,whospitalw,location,dphone,
     })
     .then((res)=>{

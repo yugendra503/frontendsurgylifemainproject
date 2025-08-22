@@ -9,7 +9,7 @@ const AddOffer= () => {
 
   const addOfferData=(e)=>{
       e.preventDefault();
-        axios.post(`http://localhost:4000/offer`,{
+        axios.post(`https://backendsurgylife-1.onrender.com/offer`,{
             oname,
             odesc,
             datetime,
