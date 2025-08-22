@@ -19,7 +19,7 @@ const BookAppointment = () => {
      if(loading) return;
     setLoading(true);
     e.preventDefault();
-    axios.post(`http://localhost:4000/bookappointment`,{
+    axios.post(`https://backendsurgylife-1.onrender.com/bookappointment`,{
       trname,dname,pname,pphone,pemail,plocation,pmessage,
     })
     .then((res)=>{
