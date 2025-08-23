@@ -43,7 +43,7 @@ const Treatments = () => {
                 <div className='col-md-3' key={treatments._id}>
                   <div className='mb-3'>
                      <img 
-  src={`http://localhost:4000/${treatments.filename}`} 
+  src={`https://backendsurgylife-1.onrender.com/${treatments.filename}`} 
   alt={treatments.tname} 
   className="img-fluid rounded"
 />
