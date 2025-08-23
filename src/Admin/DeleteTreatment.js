@@ -64,7 +64,7 @@ const DeleteTreatment = () => {
             <tr key={treatment._id}>
                   <td>
                       <img
-                     src={`http://localhost:4000/${treatment.filename}`}
+                     src={`https://backendsurgylife-1.onrender.com/${treatment.filename}`}
                      style={{width:350}}
                      className='img-fluid'
                      />
